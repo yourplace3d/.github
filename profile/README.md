@@ -50,7 +50,18 @@ licence:    MIT
 <td width="50%" valign="top">
 <a href="https://yourplace3d.github.io/3dcitydata/"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/shot-data.webp" alt="Your Place · Data showing Freiburg with its buildings coloured by rent"></a>
 <h3>Your Place · Data</h3>
-<p>Open data about your city on the same model: how steep its streets are, how busy, how its trams and buses run, what homes cost and what people earn. Or lay your own run or ride over it.</p>
+<p>
+## 🎉 Invitations
+
+Send friends an invitation they drive to themselves: enter the address, make the link, send it.
+Whoever opens it starts there in 3D and picks up pizza or drinks on the way.
+
+- 🎂 [**Make a birthday invitation →**](https://mindmacher.com/3da/?invite=birthday)
+- 🥳 [**Make a party invitation →**](https://mindmacher.com/3da/?invite=party)
+
+![Party invitation: the form on the left, the card the guest sees on the right](IMG_0492.png)
+
+Open data about your city on the same model: how steep its streets are, how busy, how its trams and buses run, what homes cost and what people earn. Or lay your own run or ride over it.</p>
 <p><a href="https://yourplace3d.github.io/3dcitydata/"><b>Open it →</b></a> · <a href="https://github.com/yourplace3d/3d-city/tree/v2">Code</a></p>
 </td>
 </tr>
